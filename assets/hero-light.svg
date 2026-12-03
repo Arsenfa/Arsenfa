@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 230" role="img" aria-labelledby="title desc">
+  <title id="title">Alfan Januar — Android &amp; Frontend Engineer</title>
+  <desc id="desc">Available for work in Bandung, Indonesia. Building native Kotlin and Jetpack Compose apps and TypeScript and Next.js web products.</desc>
+  <defs>
+    <linearGradient id="accent"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#6D28D9"/></linearGradient>
+    <linearGradient id="sweep"><stop stop-color="#2563EB" stop-opacity="0"/><stop offset=".5" stop-color="#2563EB"/><stop offset="1" stop-color="#6D28D9" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".48" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#656D76"/></pattern>
+    <mask id="grid-mask"><rect width="880" height="230" fill="url(#fade)"/></mask>
+    <clipPath id="card"><rect width="880" height="230" rx="16"/></clipPath>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1F2328; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #656D76; }
+      .dot { transform-box: fill-box; transform-origin: center; animation: pulse 3s ease-in-out infinite; }
+      .sweep { animation: sweep 8s ease-in-out infinite; }
+      @keyframes pulse { 50% { opacity: .42; transform: scale(.76); } }
+      @keyframes sweep { 0%, 22% { opacity: 0; transform: translateX(-90px); } 55% { opacity: .6; } 83%, 100% { opacity: 0; transform: translateX(850px); } }
+      @media (prefers-reduced-motion: reduce) { .dot, .sweep { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="880" height="230" fill="#FFFFFF"/>
+    <rect width="880" height="230" fill="url(#dots)" opacity=".28" mask="url(#grid-mask)"/>
+    <path d="M676 163h168 M800 62h44v101 M819 62v101 M676 147h168 M826 49v15m-7-7h15" fill="none" stroke="#D0D7DE" opacity=".65"/>
+    <rect width="880" height="3" fill="url(#accent)"/>
+    <path d="M36 174h808" stroke="#D0D7DE"/>
+    <rect class="sweep" x="36" y="173" width="110" height="2" fill="url(#sweep)" opacity="0"/>
+  </g>
+  <rect x=".5" y=".5" width="879" height="229" rx="15.5" fill="none" stroke="#D0D7DE"/>
+  <rect x="36" y="23" width="260" height="26" rx="13" fill="#F6F8FA" stroke="#D0D7DE"/>
+  <circle class="dot" cx="50" cy="36" r="3.5" fill="#1A7F37"/>
+  <text x="62" y="40" class="mono" font-size="11" font-weight="600" letter-spacing=".46">AVAILABLE FOR WORK · BANDUNG, ID</text>
+  <text x="844" y="40" class="mono" font-size="12" text-anchor="end">github.com/Arsenfa</text>
+  <text x="34" y="104" font-size="53" font-weight="750" letter-spacing="-2.7">Alfan Januar</text>
+  <text x="36" y="133" font-size="23" font-weight="650" letter-spacing="-.38">Android &amp; Frontend Engineer</text>
+  <text x="36" y="158" font-size="15" style="fill: #656D76">Building native Kotlin / Jetpack Compose apps and crisp TypeScript / Next.js web products.</text>
+  <g fill="#F6F8FA" stroke="#D0D7DE">
+    <rect x="36" y="187" width="192" height="25" rx="12.5"/>
+    <rect x="238" y="187" width="230" height="25" rx="12.5"/>
+    <rect x="478" y="187" width="207" height="25" rx="12.5"/>
+  </g>
+  <g font-size="11.5" text-anchor="middle">
+    <text class="mono" x="132" y="204">Kotlin · Jetpack Compose</text>
+    <text class="mono" x="353" y="204">Next.js · React 19 · TypeScript</text>
+    <text class="mono" x="581.5" y="204">UI/UX · Clean Architecture</text>
+  </g>
+</svg>

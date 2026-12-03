@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 215" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering telemetry and language footprint for Arsenfa</title>
+  <desc id="desc">Contributions (12m): 63; Commits (12m): 52; Public Projects: 6; Pull Requests (12m): 4. Weekly contributions, oldest to newest: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6.
+    Language footprint by byte share: Kotlin 33.6%, JavaScript 28.3%, TypeScript 25.5%, HTML 11.0%, CSS 1.5%, Other 0.1%. Synced 2026-12-03 UTC.</desc>
+  <defs>
+    <clipPath id="language-bar"><rect x="472" y="56" width="384" height="12" rx="6"/></clipPath>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F0F6FC; }
+      .heading, .small, .value { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .heading { font-size: 13px; font-weight: 700; letter-spacing: .9px; }
+      .small { font-size: 11px; fill: #8B949E; }
+      .label { font-size: 12px; fill: #8B949E; }
+      .value { font-size: 23px; font-weight: 700; font-variant-numeric: tabular-nums; }
+      .legend { font-size: 13px; font-weight: 600; }
+    </style>
+  </defs>
+  <rect width="880" height="215" rx="16" fill="#0D1117"/>
+  <rect x="0.5" y=".5" width="431" height="214" rx="15.5" fill="#161B22" stroke="#30363D"/> <rect x="448.5" y=".5" width="431" height="214" rx="15.5" fill="#161B22" stroke="#30363D"/>
+  <text x="24" y="33" class="heading">ENGINEERING TELEMETRY</text>
+  <text x="408" y="33" text-anchor="end" class="small">Synced 2026-12-03 UTC</text>
+  <text x="24" y="60" class="label">Contributions (12m)</text><text x="24" y="86" class="value">63</text> <text x="230" y="60" class="label">Commits (12m)</text><text x="230" y="86" class="value">52</text> <text x="24" y="114" class="label">Public Projects</text><text x="24" y="140" class="value">6</text> <text x="230" y="114" class="label">Pull Requests (12m)</text><text x="230" y="140" class="value">4</text>
+  <path d="M24 154h384" stroke="#30363D"/>
+  <text x="24" y="190" class="small">LAST 12 WEEKS</text>
+  <rect x="144" y="190" width="13" height="2" rx="2" fill="#30363D"><title>0 contributions</title></rect> <rect x="163" y="190" width="13" height="2" rx="2" fill="#30363D"><title>0 contributions</title></rect> <rect x="182" y="190" width="13" height="2" rx="2" fill="#30363D"><title>0 contributions</title></rect> <rect x="201" y="190" width="13" height="2" rx="2" fill="#30363D"><title>0 contributions</title></rect> <rect x="220" y="190" width="13" height="2" rx="2" fill="#30363D"><title>0 contributions</title></rect> <rect x="239" y="190" width="13" height="2" rx="2" fill="#30363D"><title>0 contributions</title></rect> <rect x="258" y="190" width="13" height="2" rx="2" fill="#30363D"><title>0 contributions</title></rect> <rect x="277" y="190" width="13" height="2" rx="2" fill="#30363D"><title>0 contributions</title></rect> <rect x="296" y="190" width="13" height="2" rx="2" fill="#30363D"><title>0 contributions</title></rect> <rect x="315" y="190" width="13" height="2" rx="2" fill="#30363D"><title>0 contributions</title></rect> <rect x="334" y="190" width="13" height="2" rx="2" fill="#30363D"><title>0 contributions</title></rect> <rect x="353" y="168" width="13" height="24" rx="2" fill="#3FB950"><title>6 contributions</title></rect>
+  <text x="472" y="33" class="heading">LANGUAGE FOOTPRINT</text>
+  <text x="856" y="33" text-anchor="end" class="small">Original Repos</text>
+  <rect x="472" y="56" width="384" height="12" rx="6" fill="#30363D"/>
+  <g clip-path="url(#language-bar)"><rect x="472.000" y="56" width="129.149" height="12" fill="#7F52FF"/> <rect x="601.149" y="56" width="108.503" height="12" fill="#F1E05A"/> <rect x="709.652" y="56" width="97.974" height="12" fill="#3178C6"/> <rect x="807.625" y="56" width="42.293" height="12" fill="#E34C26"/> <rect x="849.918" y="56" width="5.827" height="12" fill="#563D7C"/> <rect x="855.745" y="56" width="0.255" height="12" fill="#8B949E"/></g>
+  <circle cx="476" cy="97" r="4" fill="#7F52FF" stroke="#30363D"/><text x="487" y="101" class="legend">Kotlin</text><text x="644" y="101" class="small" text-anchor="end">33.6%</text> <circle cx="674" cy="97" r="4" fill="#F1E05A" stroke="#30363D"/><text x="685" y="101" class="legend">JavaScript</text><text x="842" y="101" class="small" text-anchor="end">28.3%</text> <circle cx="476" cy="125" r="4" fill="#3178C6" stroke="#30363D"/><text x="487" y="129" class="legend">TypeScript</text><text x="644" y="129" class="small" text-anchor="end">25.5%</text> <circle cx="674" cy="125" r="4" fill="#E34C26" stroke="#30363D"/><text x="685" y="129" class="legend">HTML</text><text x="842" y="129" class="small" text-anchor="end">11.0%</text> <circle cx="476" cy="153" r="4" fill="#563D7C" stroke="#30363D"/><text x="487" y="157" class="legend">CSS</text><text x="644" y="157" class="small" text-anchor="end">1.5%</text> <circle cx="674" cy="153" r="4" fill="#8B949E" stroke="#30363D"/><text x="685" y="157" class="legend">Other</text><text x="842" y="157" class="small" text-anchor="end">0.1%</text>
+  <text x="472" y="190" class="small">Share of bytes in public projects</text>
+</svg>

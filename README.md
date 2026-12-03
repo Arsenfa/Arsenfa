@@ -1,207 +1,81 @@
-<!-- Banner -->
-<p align="center">
-  <a href="https://github.com/Arsenfa">
-    <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=0,2,4,11&height=250&section=header&text=Alfan%20Januar&fontSize=50&animation=twinkling&fontAlignY=32&desc=Android%20Developer%20%7C%20Frontend%20Engineer&descAlignY=60&descSize=20" width="100%" />
-  </a>
-</p>
-
-<!-- Typing SVG -->
-<p align="center">
-  <a href="https://github.com/Arsenfa">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Building+modern+Android+apps+with+Kotlin;Crafting+responsive+web+experiences;Clean+Architecture+%7C+MVVM+%7C+Jetpack+Compose;Always+learning%2C+always+shipping" />
-  </a>
-</p>
-
----
-
-<!-- About Section -->
-## About Me
-
-```kotlin
-val alfan = Developer(
-    name = "Alfan Januar",
-    role = "Android Developer & Frontend Engineer",
-    languages = listOf("Kotlin", "TypeScript", "Java", "JavaScript"),
-    frameworks = listOf("Jetpack Compose", "React", "Material 3"),
-    currentlyBuilding = "Production-grade Android applications",
-    currentlyLearning = "Advanced Jetpack Compose animations & KMP",
-    funFact = "I debug with println and I'm not ashamed"
-)
-```
-
-- Writing clean, testable Kotlin and TypeScript code
-- Focused on modern Android development with **Jetpack Compose** and **Material 3**
-- Building full-stack web apps with **React 19** and **TypeScript**
-- Passionate about UI/UX, clean architecture, and developer experience
-
----
-
-<!-- Tech Stack -->
-## Tech Stack
+<a href="https://alfan-januar.my.id">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" alt="Alfan Januar — Android &amp; Frontend Engineer" width="100%" />
+  </picture>
+</a>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,java,typescript,react,nextjs,tailwind,firebase,git,github,gradle,figma,vscode,linux&perline=14" />
+  <a href="https://alfan-januar.my.id/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/alfan-januar-5a1a39308">LinkedIn</a> ·
+  <a href="mailto:alfanjanuar.work@gmail.com">Email</a> ·
+  <a href="https://x.com/fanlleys">X</a> ·
+  <a href="https://www.instagram.com/fanllyl/">Instagram</a>
 </p>
 
-| Domain | Technologies |
-|--------|-------------|
-| **Mobile** | Kotlin, Jetpack Compose, Material 3, Room DB, DataStore, Firebase |
-| **Frontend** | React 19, TypeScript, Tailwind CSS, Framer Motion, Vite |
-| **AI/ML** | Gemini API, Speech Recognition, Vision OCR |
-| **Architecture** | MVVM, Clean Architecture, Repository Pattern |
-| **Tools** | Git, GitHub Actions, Gradle, Android Studio, VS Code |
+## Overview
 
----
+I'm an Android and frontend engineer in Bandung, studying Digital Business at STT Mandala with a background in Software Engineering (RPL).
+At PT Akur Pratama (Yogya Center), I worked with the internship team on the UI/UX and frontend for two internal applications, WISE Warehouse Management System and Self Checkout.
 
-<!-- Featured Projects -->
-## Featured Projects
+## Selected work
 
-<table align="center">
-
-<tr>
-  <td width="50%" valign="top">
-    <h3 align="center">KasirKu</h3>
-    <p align="center">
-      <a href="https://github.com/Arsenfa/KasirKu">
-        <img src="https://img.shields.io/badge/Android-POS-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-      </a>
-    </p>
-    <p align="center">
-      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-      <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=android" />
-      <img src="https://img.shields.io/badge/Room-2.7.0-green?style=flat-square" />
-    </p>
-    <p align="center">
-      Modern POS system for Android with multi-cashier support, real-time reporting, barcode scanning, Bluetooth thermal printer integration, admin panel, and dark mode.
-    </p>
-  </td>
-  <td width="50%" valign="top">
-    <h3 align="center">NoteAi</h3>
-    <p align="center">
-      <a href="https://github.com/Arsenfa/NoteAi">
-        <img src="https://img.shields.io/badge/Android-AI_Notes-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-      </a>
-    </p>
-    <p align="center">
-      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-      <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=google" />
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase" />
-    </p>
-    <p align="center">
-      AI-powered note-taking app with Gemini integration, Vision OCR, voice dictation, Firebase Auth, cloud sync, and smart categorization.
-    </p>
-  </td>
-</tr>
-
-<tr>
-  <td width="50%" valign="top">
-    <h3 align="center">UrbanStep</h3>
-    <p align="center">
-      <a href="https://github.com/Arsenfa/UrbanStep">
-        <img src="https://img.shields.io/badge/Web-E--Commerce-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-      </a>
-    </p>
-    <p align="center">
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-    </p>
-    <p align="center">
-      Full-stack e-commerce platform with modern UI/UX, built with TypeScript and React.
-    </p>
-  </td>
-  <td width="50%" valign="top">
-    <h3 align="center">Portfolio</h3>
-    <p align="center">
-      <a href="https://github.com/Arsenfa/alfanjanuar-portfolio">
-        <img src="https://img.shields.io/badge/Web-Portfolio-06B6D4?style=for-the-badge&logo=react&logoColor=white" />
-      </a>
-    </p>
-    <p align="center">
-      <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" />
-      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-      <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
-    </p>
-    <p align="center">
-      Minimalist developer portfolio showcasing enterprise projects and personal work with smooth animations.
-    </p>
-  </td>
-</tr>
-
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Arsenfa/KasirKu">KasirKu</a></strong>
+      <p>Android point of sale with separate cashier and admin workflows, barcode scanning, and thermal receipts.</p>
+      <code>Kotlin · Jetpack Compose · Material 3 · Room</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Arsenfa/NoteAi">NoteAi</a></strong>
+      <p>Android notebook with Gemini summaries and image-to-text capture, local storage, and Firestore sync.</p>
+      <code>Kotlin · Jetpack Compose · Gemini API · Firebase</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Arsenfa/Top-Up">TopUpKu</a></strong> · <a href="https://topupku-app.vercel.app">Live demo</a>
+      <p>Game top-up storefront with Midtrans checkout, order tracking, and an admin dashboard.</p>
+      <code>Next.js 16 · React 19 · Prisma · Midtrans</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Arsenfa/UrbanStep">UrbanStep</a></strong>
+      <p>Fashion storefront with browsable collections, product details, and a persistent shopping cart.</p>
+      <code>Next.js 14 · TypeScript · Supabase · Framer Motion</code>
+    </td>
+  </tr>
 </table>
 
----
+## Industry & web highlights
 
-<!-- GitHub Stats -->
-## GitHub Analytics
+- **PT Akur Pratama (Yogya Center)** · Frontend & UI/UX internship, Jun 2025–Jan 2026. [WISE WMS and Self Checkout](https://github.com/Arsenfa/internship).
+- **Personal portfolio** · [alfan-januar.my.id](https://alfan-januar.my.id). React 19, Vite 6, Tailwind CSS v4, and Vercel Edge.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Arsenfa&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&include_all_commits=true&count_private=true" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arsenfa&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&langs_count=8" width="49%" />
-</p>
+## Core stack
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Arsenfa&theme=github-dark-blue&hide_border=true&background=0D1117" />
-</p>
+| Area | Tools |
+| --- | --- |
+| Mobile | Kotlin, Jetpack Compose, Material 3, Room, Android Studio |
+| Web frontend & full stack | TypeScript, React, Next.js, Vite, Tailwind CSS |
+| Backend, data & AI | Prisma, PostgreSQL, Supabase, Firebase, Gemini API |
+| Design & workflow | Figma, Git, GitHub Actions, Gradle |
 
-<!-- Activity Graph -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Arsenfa&theme=github-dark&hide_border=true&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=58A6FF&area=true" width="100%" />
-</p>
+## Live activity & telemetry
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
+  <img src="./assets/telemetry-dark.svg" alt="GitHub contributions, commits, pull requests, and code language breakdown across public projects" width="100%" />
+</picture>
 
-<!-- Snake Animation -->
-## Contribution Graph
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Arsenfa/Arsenfa/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</p>
-
----
-
-<!-- Development Philosophy -->
-## Development Philosophy
-
-```
-Architecture > Code
-Readability > Cleverness
-Shipping > Perfection
-```
-
-- **Clean Architecture** — Separation of concerns with MVVM and repository patterns
-- **Type Safety** — Leveraging Kotlin's null safety and TypeScript's strict mode
-- **Reactive Patterns** — Kotlin Flow for Android, hooks and state management for web
-- **Production Grade** — Error handling, testing, and performance optimization from day one
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arsenfa/Arsenfa/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arsenfa/Arsenfa/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Arsenfa/Arsenfa/output/github-contribution-grid-snake.svg" alt="Animated snake tracing the GitHub contribution calendar" width="100%" />
+</picture>
 
 ---
 
-<!-- Connect -->
-## Let's Connect
-
-<p align="center">
-  <a href="https://alfanjanuar.is-a.dev">
-    <img src="https://img.shields.io/badge/Portfolio-alfanjanuar.is_a.dev-000000?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="mailto:alfanjanuar50@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/alfanjanuar">
-    <img src="https://img.shields.io/badge/LinkedIn-alfanjanuar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Arsenfa">
-    <img src="https://img.shields.io/badge/GitHub-Arsenfa-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-<!-- Visitor Counter -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Arsenfa&label=Profile%20Visitors&color=58A6FF&style=for-the-badge" />
-</p>
-
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4,11&height=120&section=footer" width="100%" />
-</p>
+Available for Android and frontend work · [alfanjanuar.work@gmail.com](mailto:alfanjanuar.work@gmail.com) · [alfan-januar.my.id](https://alfan-januar.my.id)
