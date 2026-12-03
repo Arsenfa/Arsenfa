@@ -45,14 +45,13 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
 """
 
 
-def github(path, *, token=None, payload=None):
+def github(path, *, token, payload=None):
     headers = {
         "Accept": "application/vnd.github+json",
+        "Authorization": f"Bearer {token}",
         "User-Agent": "Arsenfa-profile-telemetry",
     }
     body = None
-    if token:
-        headers["Authorization"] = f"Bearer {token}"
     if payload is not None:
         headers["Content-Type"] = "application/json"
         body = json.dumps(payload).encode()
@@ -61,12 +60,10 @@ def github(path, *, token=None, payload=None):
         return json.load(response)
 
 
-def public_projects():
-    # Public REST results keep the project data identical with the user's token
-    # and the repository-scoped Actions token.
+def public_projects(token):
     page = 1
     while True:
-        repos = github(f"/users/{LOGIN}/repos?type=owner&per_page=100&page={page}")
+        repos = github(f"/users/{LOGIN}/repos?type=owner&per_page=100&page={page}", token=token)
         for repo in repos:
             if not repo["fork"] and not repo["private"] and repo["name"].lower() != LOGIN.lower():
                 yield repo["name"]
@@ -182,10 +179,11 @@ def main():
         sum(day["contributionCount"] for day in week["contributionDays"])
         for week in calendar["weeks"][-12:]
     ]
-    projects = list(public_projects())
+    projects = list(public_projects(token))
     language_bytes = Counter()
     for repo in projects:
-        language_bytes.update(github(f"/repos/{LOGIN}/{quote(repo, safe='')}/languages"))
+        path = f"/repos/{LOGIN}/{quote(repo, safe='')}/languages"
+        language_bytes.update(github(path, token=token))
 
     metrics = {
         "Contributions (12m)": calendar["totalContributions"],
