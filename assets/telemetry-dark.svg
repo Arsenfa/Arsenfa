@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 215" role="img" aria-labelledby="title desc">
   <title id="title">Engineering telemetry and language footprint for Arsenfa</title>
   <desc id="desc">Contributions (12m): 66; Commits (12m): 55; Public Projects: 6; Pull Requests (12m): 4. Weekly contributions, oldest to newest: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 9, 0.
-    Language footprint by byte share: Kotlin 33.6%, JavaScript 28.3%, TypeScript 25.5%, HTML 11.0%, CSS 1.5%, Other 0.1%. Synced 2026-12-06 UTC.</desc>
+    Language footprint by byte share: Kotlin 33.6%, JavaScript 28.3%, TypeScript 25.5%, HTML 11.0%, CSS 1.5%, Other 0.1%. Synced 2026-12-07 UTC.</desc>
   <defs>
     <clipPath id="language-bar"><rect x="472" y="56" width="384" height="12" rx="6"/></clipPath>
     <style>
@@ -17,7 +17,7 @@
   <rect width="880" height="215" rx="16" fill="#0D1117"/>
   <rect x="0.5" y=".5" width="431" height="214" rx="15.5" fill="#161B22" stroke="#30363D"/> <rect x="448.5" y=".5" width="431" height="214" rx="15.5" fill="#161B22" stroke="#30363D"/>
   <text x="24" y="33" class="heading">ENGINEERING TELEMETRY</text>
-  <text x="408" y="33" text-anchor="end" class="small">Synced 2026-12-06 UTC</text>
+  <text x="408" y="33" text-anchor="end" class="small">Synced 2026-12-07 UTC</text>
   <text x="24" y="60" class="label">Contributions (12m)</text><text x="24" y="86" class="value">66</text> <text x="230" y="60" class="label">Commits (12m)</text><text x="230" y="86" class="value">55</text> <text x="24" y="114" class="label">Public Projects</text><text x="24" y="140" class="value">6</text> <text x="230" y="114" class="label">Pull Requests (12m)</text><text x="230" y="140" class="value">4</text>
   <path d="M24 154h384" stroke="#30363D"/>
   <text x="24" y="190" class="small">LAST 12 WEEKS</text>
